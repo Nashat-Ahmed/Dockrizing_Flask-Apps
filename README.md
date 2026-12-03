@@ -150,11 +150,3 @@ Clone Repository, Build Docker Image, Run Tests (`pytest` inside the image), Pus
 | Jenkins "Run Tests" stage fails | The `pytest` command finds no tests or `pytest` is not installed in the image | Add tests and `pytest` to `requirements.txt`, or remove the stage for projects without tests |
 | Jenkins cannot clone or push | Wrong repository URL, or the `docker-hub-repo` credential is missing | Check the `git url` in the Jenkinsfile and create the credential in Jenkins |
 | `docker: permission denied` | Your user is not in the `docker` group | `sudo usermod -aG docker $USER`, then log out and in |
-
-### Screenshots
-
-> Add real screenshots here. Suggested: the To-Do app in the browser, `docker-compose ps`, the Flask app response, and the Jenkins stage view.
->
-> **Placeholder:** To-Do app
->
-> **Placeholder:** `docker-compose ps` output
